@@ -37,7 +37,7 @@ Claims by status: Paid 9,949, Completed 9,661, Appealed 9,704, Pending 9,647, De
 
 Average claim by region: Central 12,106.27, Northeast 12,174.67, South 12,508.06, West 12,061.69.
 
-![Orders by claim status](images/status_chart.png)
+![Orders by claim status](status_chart.png)
 
 ## Data quality issues I flagged
 - Orders paid before the service date
@@ -47,8 +47,8 @@ Average claim by region: Central 12,106.27, Northeast 12,174.67, South 12,508.06
 - Locations that appear in more than one region
 
 ## Files
-- `excel/claims_analysis.xlsx`: raw data, clean data, cleaning log, data checks and analysis sheets
-- `images/status_chart.png`: orders by claim status
+- `claims_analysis.xlsx`: raw data, clean data, cleaning log, data checks and analysis sheets
+- `status_chart.png`: orders by claim status
 
 ## Tools and skills
 Excel: Text import, Remove Duplicates, Find & Replace, Text to Columns, tables, COUNTIF, COUNTIFS, AVERAGEIF, AVERAGEIFS, text and date functions, charts.
